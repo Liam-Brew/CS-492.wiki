@@ -1,5 +1,12 @@
 # OS Scope
 
+## Table of Contents
+
+- [OS Scope](#os-scope)
+  - [Table of Contents](#table-of-contents)
+  - [Generations of Computer Systems](#generations-of-computer-systems)
+  - [Types of OSs](#types-of-oss)
+
 ## Generations of Computer Systems
 
 **Moore's law** states that the number of transistors in an integrated circuit doubles about every two years
