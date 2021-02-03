@@ -1,5 +1,19 @@
 # OS Roles
 
+## Table of Contents
+
+- [OS Roles](#os-roles)
+  - [Table of Contents](#table-of-contents)
+  - [Hardware/User Gap](#hardwareuser-gap)
+  - [OS as an Extended Machine](#os-as-an-extended-machine)
+  - [OS as a Resource Manager](#os-as-a-resource-manager)
+    - [Multiprogramming](#multiprogramming)
+    - [Time-sharing](#time-sharing)
+  - [Examples](#examples)
+    - [Multiprogramming 1](#multiprogramming-1)
+    - [Multiprogramming 2](#multiprogramming-2)
+    - [Time-sharing 1](#time-sharing-1)
+
 ## Hardware/User Gap
 
 The **operating system** is the software that runs directly on the hardware of a computer and provides the basis on which to build and use applications efficiently and safely
@@ -87,7 +101,7 @@ Therefore, the I/O device is idle for only the initial **40 units**. The CPU is 
 
 ![multiprogramming_example2_chart](https://github.com/Liam-Brew/CS-492/blob/master/Notes/assets/introduction/multiprogramming_example2_chart.PNG)
 
-### Time-sharing
+### Time-sharing 1
 
 ![time_sharing_example](https://github.com/Liam-Brew/CS-492/blob/master/Notes/assets/introduction/time_sharing_example.PNG)
 
