@@ -3,6 +3,7 @@
 
   - [OS Roles](https://github.com/Liam-Brew/CS-492/wiki/OS-Roles)
   - [OS Scope](https://github.com/Liam-Brew/CS-492/wiki/OS-Scope)
+  - [OS Structure](https://github.com/Liam-Brew/CS-492/wiki/OS-Structure)
 
 </details>
 <details>
